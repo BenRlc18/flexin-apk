@@ -100,7 +100,13 @@ adb install -r flexin-universel.apk
 3. Laisse **Rester connecté** coché pour ne plus avoir à te reconnecter, même après un redémarrage de la TV. Décoche-le sur une TV que d'autres utilisent.
 4. **Se connecter**.
 
-L'adresse du serveur est déjà réglée dans l'appli : tu n'as rien d'autre à taper.
+L'adresse du serveur de benplex est déjà réglée dans l'appli : tu n'as rien d'autre à taper.
+
+### Tu veux utiliser ton propre serveur Jellyfin
+
+Sur la page de connexion, choisis **Options avancées**, entre l'adresse de ton serveur (par exemple `jellyfin.mondomaine.fr` ou `192.168.1.20:8096`), puis **Utiliser ce serveur**. Flexin vérifie qu'un serveur Jellyfin répond bien à cette adresse. Le bouton **Serveur benplex** permet de revenir au serveur d'origine.
+
+Sur un autre serveur, « Créer un compte » n'apparaît pas (les codes d'invitation ne servent que sur le serveur de benplex), et l'accueil n'a pas les rangées Tendances et Top 10, qui sont préparées par le serveur de benplex.
 
 ### Tu n'as pas de compte
 
@@ -137,6 +143,11 @@ Sur l'accueil, dans le grand carrousel du haut :
 ### Le menu du haut
 
 **Accueil · Films · Séries · Animation · Ma liste · Recherche**, et ta pastille de profil à droite.
+
+OK sur la pastille ouvre un menu :
+- **Compte** : ton nom, le serveur utilisé, et le changement de mot de passe ;
+- **Paramètres** : langue audio et sous-titres préférés, qualité de lecture (Originale, 1080p, 720p pour une connexion lente) ;
+- **Déconnexion** : demande une confirmation avant de te déconnecter.
 
 ### L'accueil
 
@@ -218,9 +229,9 @@ flowchart LR
 
 [Jellyfin](https://jellyfin.org/) est un serveur multimédia **libre et gratuit** : tu le mets sur un ordinateur ou un NAS qui contient tes films et tes séries, et il les rend accessibles sur tous tes écrans, comme un Netflix perso.
 
-**Important :** la version actuelle de Flexin est réglée sur le serveur de benplex. Elle ne peut pas encore se brancher sur un autre serveur Jellyfin.
+Flexin est réglée par défaut sur le serveur de benplex, mais tu peux la brancher sur **ton propre serveur** avec **Options avancées** sur la page de connexion (voir la [partie 3](#3-se-connecter-ou-créer-un-compte)).
 
-Si tu veux monter ton propre serveur :
+Pour monter ton serveur :
 
 | Étape | Documentation officielle |
 |---|---|
@@ -242,7 +253,7 @@ Si tu veux monter ton propre serveur :
 | **« Identifiants refusés »** | Vérifie ton nom d'utilisateur et ton mot de passe avec l'œil. Ce sont les mêmes que sur le site Jellyfin. |
 | **« Le service d'inscription ne répond pas »** | Le service est momentanément indisponible : réessaie plus tard. |
 | **« Code d'invitation invalide » / « déjà utilisé » / « expiré »** | Demande un nouveau code. Chaque code ne sert qu'une fois et seulement quelques jours. |
-| **La vidéo saccade** | Ta connexion internet est sans doute trop lente pour le fichier d'origine (une 4K demande au moins 40 à 60 Mb/s). Un choix de qualité arrive dans une prochaine version. |
+| **La vidéo saccade** | Ta connexion internet est sans doute trop lente pour le fichier d'origine (une 4K demande au moins 40 à 60 Mb/s). Choisis une qualité plus basse dans **Paramètres** (pastille de profil) : 1080p ou 720p. |
 | **Pas de son** | Pendant la lecture, choisis une autre piste audio avec le bouton **⚙ Réglages**. |
 | **L'ancien logo reste affiché dans le menu de la TV** après une mise à jour | C'est la TV qui garde l'ancienne image en mémoire. Redémarre-la, ou désinstalle puis réinstalle Flexin. |
 | **Émulateur : « Windows Hypervisor Platform is not enabled »** | Active la **Plateforme de l'hyperviseur Windows** et redémarre (voir la [méthode D](#méthode-d--sur-un-pc-dans-lémulateur-android-tv-pour-tester)). |
