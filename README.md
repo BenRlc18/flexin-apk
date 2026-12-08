@@ -4,6 +4,8 @@
 
 Flexin est un **client** : elle n'héberge aucun film. Les films et les séries sont sur un serveur Jellyfin, et Flexin les affiche et les lit. Aujourd'hui, elle est réglée sur le serveur de **benplex**.
 
+> **Sur la TV, dans l'appli Downloader : tape le code `2855295`**
+>
 > **Télécharger la dernière version :** [flexin-universel.apk](https://github.com/BenRlc18/flexin-apk/releases/latest/download/flexin-universel.apk) · [toutes les versions](https://github.com/BenRlc18/flexin-apk/releases)
 
 ---
@@ -53,14 +55,18 @@ Flexin n'est pas sur le Play Store. On l'installe à partir d'un fichier **APK**
 2. Autorise Downloader à installer des applis :
    - **Google TV / Android TV** : Paramètres → Système → À propos → appuie 7 fois sur « Build Android TV OS » pour activer le mode développeur. Ensuite : Paramètres → Applis → Sécurité et restrictions → **Sources inconnues** → active **Downloader**.
    - **Fire TV** : Paramètres → Ma Fire TV → Options pour les développeurs → **Installer des applications inconnues** → active **Downloader**. Si le menu n'existe pas : Paramètres → Ma Fire TV → À propos → appuie 7 fois sur le nom de l'appareil.
-3. Ouvre Downloader et tape cette adresse :
+3. Ouvre Downloader et tape simplement le code :
+   ```
+   2855295
+   ```
+   Ce code renvoie vers l'adresse complète, que tu peux aussi taper si le code ne passe pas :
    ```
    https://github.com/BenRlc18/flexin-apk/releases/latest/download/flexin-universel.apk
    ```
 4. Le téléchargement se lance, puis Android propose **Installer** : accepte.
 5. Flexin apparaît dans la liste de tes applis. Tu peux ensuite supprimer le fichier téléchargé, comme Downloader te le propose.
 
-Cette adresse renvoie **toujours vers la dernière version** : pour mettre Flexin à jour, refais simplement la même manip.
+Le code et l'adresse renvoient **toujours vers la dernière version** : pour mettre Flexin à jour, refais simplement la même manip.
 
 ### Méthode B : avec une clé USB
 
